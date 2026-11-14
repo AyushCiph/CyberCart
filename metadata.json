@@ -1,0 +1,6 @@
+{
+  "name": "CyberCart",
+  "description": "CyberCart Administrative Console for managing products, orders, users, coupons, Play & Win rewards, payments, and security logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
